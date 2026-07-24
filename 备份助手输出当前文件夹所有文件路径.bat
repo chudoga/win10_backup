@@ -1,0 +1,1 @@
+dir /s /b | findstr /v /i /c:"$RECYCLE.BIN" > list.txt
